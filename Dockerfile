@@ -8,3 +8,4 @@ EXPOSE 8080
 # Scenario switch: change this to true, commit and push to simulate a bad release
 ENV SIMULATE_ANOMALY=false
 CMD ["python", "app.py"]
+# risky-change: Dockerfile touched
