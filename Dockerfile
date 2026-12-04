@@ -6,6 +6,6 @@ COPY app.py .
 COPY tests ./tests
 EXPOSE 8080
 # Scenario switch: change this to true, commit and push to simulate a bad release
-ENV SIMULATE_ANOMALY=false
+ENV SIMULATE_ANOMALY=true
 CMD ["python", "app.py"]
 # risky-change: Dockerfile touched
